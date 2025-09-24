@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>스텝10</title>
+    <style>
+        .container {
+            display: flex;
+            align-items: center;
+            border: 1px solid blue;
+            height: 50px;
+        }
+        .box {
+            text-align: center;
+            height: 100%;
+        }
+        .box1 {
+            background: red;
+            /* flex-grow : 1 flex-shirink : 1, flex-basic : 0
+            요소가 가능한 모든 여유공간을 차지*/
+            flex: 1;
+
+
+        }
+        .box2 {
+            /*
+                flex-grow : 0, flex-shirink : 0, flex-basic : 0
+            */
+            background: green;
+            width: 400px;
+            flex: none;
+        }
+        .box3 {
+            /*  
+                flex-grow : 2, flex-shirink : 1, flex-basic : 0
+                요소가 가능한 모든 여유공간을 차지하는데 box1의 2배
+            */
+            flex: 2;
+            background: blue;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+    </div>
+</body>
+</html>
